@@ -117,7 +117,7 @@ class ProjectController extends Controller
         $approvedPercent = $total ? round(($approved / $total) * 100) : 0;
         $rejectedPercent = $total ? round(($rejected / $total) * 100) : 0;
 
-        return view('backend.layouts.dashboard', compact(  // ✅ view bhi fix kiya
+        return view('backend.layouts.dashboard', compact(  
             'total',
             'pending',
             'approved',
